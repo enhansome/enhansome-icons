@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "tailwindlabs",
             "repo": "heroicons",
-            "stars": 23935,
+            "stars": 23995,
             "topics": []
           },
           "first_seen": "2026-08-28T21:27:32.861Z"
@@ -31,16 +31,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
+            "description": "A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
             "homepage": "https://tabler.io/icons",
             "id": 243546335,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:40:38Z",
+            "last_commit": "2026-12-30T22:52:14Z",
             "open_issues": 76,
             "owner": "tabler",
             "repo": "tabler-icons",
-            "stars": 22907,
+            "stars": 23184,
             "topics": [
               "bootstrap-icons",
               "components",
@@ -76,7 +76,7 @@
             "open_issues": 35,
             "owner": "edent",
             "repo": "SuperTinyIcons",
-            "stars": 15448,
+            "stars": 15452,
             "topics": [
               "hacktoberfest",
               "logo",
@@ -101,10 +101,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2025-01-20T01:57:40Z",
-            "open_issues": 1147,
+            "open_issues": 1152,
             "owner": "Templarian",
             "repo": "MaterialDesign",
-            "stars": 11314,
+            "stars": 11323,
             "topics": [
               "android",
               "bootstrap",
@@ -134,7 +134,7 @@
             "open_issues": 26,
             "owner": "evil-icons",
             "repo": "evil-icons",
-            "stars": 5005,
+            "stars": 5002,
             "topics": [
               "evil-icons",
               "icons",
@@ -158,8 +158,8 @@
             "id": 82809389,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T07:19:32Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-31T18:14:49Z",
+            "open_issues": 2,
             "owner": "icons8",
             "repo": "line-awesome",
             "stars": 1318,
@@ -186,7 +186,7 @@
             "open_issues": 24,
             "owner": "artcoholic",
             "repo": "akar-icons",
-            "stars": 421,
+            "stars": 422,
             "topics": [
               "icon-pack",
               "icons",
@@ -240,7 +240,7 @@
             "language": "JavaScript",
             "license": "CC0-1.0",
             "last_commit": "2024-08-19T15:29:55Z",
-            "open_issues": 101,
+            "open_issues": 102,
             "owner": "spothq",
             "repo": "cryptocurrency-icons",
             "stars": 2758,
@@ -285,7 +285,7 @@
             "open_issues": 4,
             "owner": "ErikThiart",
             "repo": "cryptocurrency-icons",
-            "stars": 250,
+            "stars": 251,
             "topics": [
               "altcoins",
               "bitcoin",
@@ -314,7 +314,7 @@
             "open_issues": 13,
             "owner": "BitcoinDesign",
             "repo": "Bitcoin-Icons",
-            "stars": 125,
+            "stars": 126,
             "topics": [
               "bitcoin",
               "design",
@@ -328,7 +328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:09:24.440Z",
+    "last_updated": "2027-01-01T18:57:15.336Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Web Font Icons",
@@ -337,10 +337,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-01T10:12:36Z",
-      "open_issues": 5,
+      "open_issues": 16,
       "owner": "vkarampinis",
       "repo": "awesome-icons",
-      "stars": 1584,
+      "stars": 1588,
       "topics": [
         "awesome",
         "awesome-list",
